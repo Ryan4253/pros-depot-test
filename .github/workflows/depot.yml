@@ -1,0 +1,10 @@
+name: Depot test
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  depot:
+    runs-on: ubuntu-latest
+    steps:
+      # repo and source-repo left empty on purpose: both should fall back to this repo
+      - uses: RaidZeroLib/pros-depot@main
